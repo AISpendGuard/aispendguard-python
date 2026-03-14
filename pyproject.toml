@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "aispendguard"
-version = "0.1.0"
+version = "0.1.1"
 description = "Python SDK for AISpendGuard — track AI API spend with tags-only observability"
 readme = "README.md"
 license = "MIT"
